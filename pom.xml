@@ -17,12 +17,12 @@
 	<distributionManagement>
 		 <snapshotRepository>
 		    <id>NexusRepo</id>
-		    <url>http://15.252.72.184:8081/repository/Ajith-repo-release/</url>
+		    <url>http://15.252.72.184:8081/repository/Ajith-repo-snapshot/</url>
 		 </snapshotRepository>
 		
 		<repository>
 		    <id>NexusRepo</id>
-		    <url>http://15.252.72.184:8081/repository/Ajith-repo-snapshot/</url>
+		    <url>http://15.252.72.184:8081/repository/Ajith-repo-release/</url>
 		</repository>
   	</distributionManagement>
     
